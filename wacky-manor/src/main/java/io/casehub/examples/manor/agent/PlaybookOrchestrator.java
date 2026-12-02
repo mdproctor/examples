@@ -129,6 +129,10 @@ public class PlaybookOrchestrator {
                              SceneDirector sceneDirector,
                              ActionResolver actionResolver,
                              io.casehub.examples.manor.model.PlaybookMode mode) {
+        if (profileMode.characterSource() == io.casehub.neocortex.cognition.character.CharacterSource.EMERGENT
+                && mode != io.casehub.examples.manor.model.PlaybookMode.AUTONOMOUS) {
+            throw new IllegalStateException("EMERGENT profiles require AUTONOMOUS mode — scripted scenes are briefing");
+        }
         manorChannels.initChannels();
         manorChannels.dispatchScenarioStart();
         webEventBus.broadcast(io.casehub.examples.manor.web.ManorWebSocketEvent.scenario("started"));
@@ -213,7 +217,7 @@ public class PlaybookOrchestrator {
                 }
             });
         }
-        if (profileMode == io.casehub.examples.manor.model.ProfileMode.GENERIC) {
+        if (profileMode.renamesCharacters()) {
             var idMap = characterIds.renamed();
             world.remapCharacterIds(idMap);
             var remapped = new java.util.HashMap<String, SocialConfig>();
@@ -285,6 +289,7 @@ public class PlaybookOrchestrator {
                 .seedDrives(!cacheRestored)
                 .seedPeople(false)
                 .briefingMode(config.briefingMode())
+                .characterSource(profileMode.characterSource())
                 .build();
 
         var cognitionCore = pipeline.cognitionCore();

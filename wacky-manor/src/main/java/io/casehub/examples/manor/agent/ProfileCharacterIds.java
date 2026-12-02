@@ -42,7 +42,7 @@ public final class ProfileCharacterIds {
      */
     public static ProfileCharacterIds forProfile(ProfileMode profile, Collection<String> originalIds,
                                                  AgentRegistry registry, String tenantId) {
-        if (profile != ProfileMode.GENERIC || registry == null) {
+        if (!profile.renamesCharacters() || registry == null) {
             return IDENTITY;
         }
         var map = new HashMap<String, String>();

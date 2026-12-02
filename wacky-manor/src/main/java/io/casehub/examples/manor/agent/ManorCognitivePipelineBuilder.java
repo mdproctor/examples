@@ -43,6 +43,8 @@ public class ManorCognitivePipelineBuilder {
     private boolean seedGoals = true;
     private boolean seedPeople = true;
     private boolean briefingMode = true;
+    private io.casehub.neocortex.cognition.character.CharacterSource characterSource = io.casehub.neocortex.cognition.character.CharacterSource.BRIEFED;
+
     private ProfileCharacterIds characterIds = ProfileCharacterIds.identity();
 
     private ManorCognitivePipelineBuilder(@Nullable MindMapStore mindMapStore,
@@ -150,6 +152,12 @@ public class ManorCognitivePipelineBuilder {
         return this;
     }
 
+    public ManorCognitivePipelineBuilder characterSource(io.casehub.neocortex.cognition.character.CharacterSource source) {
+        this.characterSource = source != null ? source : io.casehub.neocortex.cognition.character.CharacterSource.BRIEFED;
+        return this;
+    }
+
+
     public ManorCognitivePipeline build() {
         var effectiveConfig = cognitionConfig != null ? cognitionConfig : CognitionConfig.all();
         if (config != null) {
@@ -221,9 +229,7 @@ public class ManorCognitivePipelineBuilder {
         var defaultsRegistry = new CognitiveDefaultsRegistry();
         var cogBuilder = CognitivePipelineBuilder
                 .create(moodOrch, driveOrch)
-                // The existing profiles are briefed characters: descriptor briefings, voice and soft
-                // constraints are meant to reach the prompts (neocortex defaults to EMERGENT).
-                .characterSource(io.casehub.neocortex.cognition.character.CharacterSource.BRIEFED)
+                .characterSource(characterSource)
                 .config(effectiveConfig)
                 .userModel(userModelOrch)
                 .mentalModel(mentalModelOrch)
