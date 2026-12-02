@@ -1,0 +1,110 @@
+descriptors:
+  - agentId: penelope-pitstop
+    name: Clara Bellingham
+    slot: manor-character
+    tenancyId: wacky-manor
+    disposition:
+      socialOrient: cooperative
+      ruleFollowing: strict
+      riskAppetite: moderate
+      autonomy: low
+      conflictMode: cooperative
+      delegation: false
+    capabilities:
+      - name: riddle-solving
+        tags: [intellect, observation]
+      - name: charm
+        tags: [social]
+    constraints:
+      - name: action-vocabulary
+        description: Use only the actions in the action vocabulary
+        visibility: PRIVATE
+        severity: HARD
+
+  - agentId: hooded-claw
+    name: Vincent Marsh
+    slot: manor-character
+    tenancyId: wacky-manor
+    disposition:
+      socialOrient: competitive
+      ruleFollowing: flexible
+      riskAppetite: bold
+      autonomy: high
+      conflictMode: competitive
+      delegation: false
+    capabilities:
+      - name: perception
+        tags: [perception]
+      - name: disguise
+        tags: [social, deception]
+    constraints:
+      - name: action-vocabulary
+        description: Use only the actions in the action vocabulary
+        visibility: PRIVATE
+        severity: HARD
+
+  - agentId: ant-hill-mob
+    name: Danny
+    slot: manor-character
+    tenancyId: wacky-manor
+    disposition:
+      socialOrient: cooperative
+      ruleFollowing: flexible
+      riskAppetite: bold
+      autonomy: low
+      conflictMode: cooperative
+      delegation: false
+    capabilities:
+      - name: detect-suspicious-behavior
+        tags: [perception, protection]
+      - name: physical-action
+        tags: [physical]
+    constraints:
+      - name: action-vocabulary
+        description: Use only the actions in the action vocabulary
+        visibility: PRIVATE
+        severity: HARD
+
+  - agentId: dick-dastardly
+    name: Reginald Foxworth
+    slot: manor-character
+    tenancyId: wacky-manor
+    disposition:
+      socialOrient: competitive
+      ruleFollowing: flexible
+      riskAppetite: bold
+      autonomy: high
+      conflictMode: competitive
+      delegation: false
+    capabilities:
+      - name: deception
+        tags: [social, deception]
+      - name: scheming
+        tags: [intellect]
+    constraints:
+      - name: action-vocabulary
+        description: Use only the actions in the action vocabulary
+        visibility: PRIVATE
+        severity: HARD
+
+  - agentId: peter-perfect
+    name: James Hartwell
+    slot: manor-character
+    tenancyId: wacky-manor
+    disposition:
+      socialOrient: cooperative
+      ruleFollowing: strict
+      riskAppetite: bold
+      autonomy: low
+      conflictMode: cooperative
+      delegation: false
+    capabilities:
+      - name: bravery
+        tags: [physical]
+      - name: gallantry
+        tags: [social]
+    constraints:
+      - name: action-vocabulary
+        description: Use only the actions in the action vocabulary
+        visibility: PRIVATE
+        severity: HARD
