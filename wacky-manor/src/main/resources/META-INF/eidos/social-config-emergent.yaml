@@ -1,0 +1,216 @@
+hooded-claw:
+  relationships:
+    - target: penelope-pitstop
+      pleasure: -0.3
+      arousal: 0.8
+      dominance: 0.9
+    - target: peter-perfect
+      pleasure: -0.5
+      arousal: 0.6
+      dominance: 0.4
+    - target: dick-dastardly
+      pleasure: 0.3
+      arousal: 0.4
+      dominance: 0.7
+    - target: ant-hill-mob
+      pleasure: -0.4
+      arousal: 0.5
+      dominance: 0.6
+  personality-facets:
+    - facet: Callousness
+      score: 90
+    - facet: Manipulativeness
+      score: 85
+    - facet: Grandiosity
+      score: 80
+    - facet: Suspiciousness
+      score: 70
+    - facet: Intimacy Avoidance
+      score: 75
+    - facet: Restricted Affectivity
+      score: 80
+    - facet: Deceitfulness
+      score: 85
+  relational-schemas:
+    - target: penelope-pitstop
+      trust: 0.1
+      intimacy: 0.0
+      utility: 0.9
+    - target: peter-perfect
+      trust: 0.1
+      intimacy: 0.0
+      utility: 0.2
+    - target: ant-hill-mob
+      trust: 0.0
+      intimacy: 0.0
+      utility: 0.1
+    - target: dick-dastardly
+      trust: 0.2
+      intimacy: 0.0
+      utility: 0.6
+  attachment:
+    style: dismissive-avoidant
+    anxiety: 0.1
+    avoidance: 0.8
+
+penelope-pitstop:
+  relationships:
+    - target: hooded-claw
+      pleasure: 0.5
+      arousal: 0.2
+      dominance: 0.3
+    - target: peter-perfect
+      pleasure: 0.7
+      arousal: 0.4
+      dominance: 0.4
+    - target: dick-dastardly
+      pleasure: 0.3
+      arousal: 0.3
+      dominance: 0.5
+    - target: ant-hill-mob
+      pleasure: 0.8
+      arousal: 0.2
+      dominance: 0.5
+  personality-facets:
+    - facet: Callousness
+      score: 5
+    - facet: Suspiciousness
+      score: 10
+    - facet: Hostility
+      score: 5
+  relational-schemas:
+    - target: hooded-claw
+      trust: 0.95
+      intimacy: 0.7
+      utility: 0.3
+    - target: peter-perfect
+      trust: 0.8
+      intimacy: 0.6
+      utility: 0.2
+    - target: ant-hill-mob
+      trust: 0.85
+      intimacy: 0.8
+      utility: 0.1
+  attachment:
+    style: secure
+    anxiety: 0.2
+    avoidance: 0.1
+
+peter-perfect:
+  relationships:
+    - target: penelope-pitstop
+      pleasure: 0.8
+      arousal: 0.5
+      dominance: 0.6
+    - target: hooded-claw
+      pleasure: -0.2
+      arousal: 0.4
+      dominance: 0.5
+    - target: dick-dastardly
+      pleasure: -0.4
+      arousal: 0.5
+      dominance: 0.6
+    - target: ant-hill-mob
+      pleasure: 0.4
+      arousal: 0.2
+      dominance: 0.5
+  personality-facets:
+    - facet: Callousness
+      score: 5
+    - facet: Manipulativeness
+      score: 5
+    - facet: Grandiosity
+      score: 30
+  relational-schemas:
+    - target: penelope-pitstop
+      trust: 0.9
+      intimacy: 0.7
+      utility: 0.2
+    - target: hooded-claw
+      trust: 0.3
+      intimacy: 0.0
+      utility: 0.1
+  attachment:
+    style: secure
+    anxiety: 0.3
+    avoidance: 0.1
+
+dick-dastardly:
+  relationships:
+    - target: hooded-claw
+      pleasure: 0.2
+      arousal: 0.5
+      dominance: 0.3
+    - target: penelope-pitstop
+      pleasure: 0.1
+      arousal: 0.6
+      dominance: 0.8
+    - target: peter-perfect
+      pleasure: -0.6
+      arousal: 0.7
+      dominance: 0.3
+    - target: ant-hill-mob
+      pleasure: -0.3
+      arousal: 0.4
+      dominance: 0.6
+  personality-facets:
+    - facet: Grandiosity
+      score: 80
+    - facet: Attention Seeking
+      score: 85
+    - facet: Deceitfulness
+      score: 70
+    - facet: Manipulativeness
+      score: 65
+  relational-schemas:
+    - target: penelope-pitstop
+      trust: 0.3
+      intimacy: 0.0
+      utility: 0.7
+    - target: peter-perfect
+      trust: 0.1
+      intimacy: 0.0
+      utility: 0.1
+  attachment:
+    style: dismissive-avoidant
+    anxiety: 0.2
+    avoidance: 0.7
+
+ant-hill-mob:
+  relationships:
+    - target: penelope-pitstop
+      pleasure: 0.7
+      arousal: 0.3
+      dominance: 0.3
+    - target: hooded-claw
+      pleasure: -0.3
+      arousal: 0.5
+      dominance: 0.3
+    - target: peter-perfect
+      pleasure: 0.3
+      arousal: 0.2
+      dominance: 0.4
+    - target: dick-dastardly
+      pleasure: -0.2
+      arousal: 0.4
+      dominance: 0.5
+  personality-facets:
+    - facet: Callousness
+      score: 20
+    - facet: Suspiciousness
+      score: 60
+    - facet: Risk Taking
+      score: 70
+  relational-schemas:
+    - target: penelope-pitstop
+      trust: 0.9
+      intimacy: 0.6
+      utility: 0.1
+    - target: hooded-claw
+      trust: 0.2
+      intimacy: 0.0
+      utility: 0.1
+  attachment:
+    style: anxious-preoccupied
+    anxiety: 0.5
+    avoidance: 0.2
